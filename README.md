@@ -1,6 +1,6 @@
 # Predicción de Abandono de Clientes (*Telco Customer Churn*)
 
-**Evaluación Parcial N°3 — MLY1101 Machine Learning | DuocUC**  
+**Examen — MLY1101 Machine Learning | DuocUC**  
 **Caso A:** Predicción de fuga de clientes en telecomunicaciones bajo metodología **CRISP-DM**
 
 ![Python](https://img.shields.io/badge/Python-3.15.2-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -16,7 +16,7 @@
 | Campo | Detalle |
 | :--- | :--- |
 | **Institución / Asignatura** | DuocUC — MLY1101 Machine Learning |
-| **Evaluación** | Evaluación Parcial N°3 (EP3) — Informe Técnico Reproducible |
+| **Evaluación** | Examen — Informe Técnico Reproducible |
 | **Integrantes del grupo** | **Juan Fernandez** · **Cristobal Segovia** · **Bastian Rubio** |
 | **Caso desarrollado** | Caso A: Predicción de abandono de clientes (*Telco Customer Churn*) |
 | **Modelo final seleccionado** | `VotingClassifier (Soft)` + calibración de umbral (`0.34` OOF) |
