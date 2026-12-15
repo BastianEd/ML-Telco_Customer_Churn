@@ -22,7 +22,7 @@
 | **Modelo final seleccionado** | `VotingClassifier (Soft)` + calibración de umbral (`0.34` OOF) |
 | **Rendimiento en Test (`n=1,409`)** | `ROC-AUC = 0.8468` · `PR-AUC = 0.6545` · `Recall = 0.8021` · `F1 = 0.6322` |
 | **Notebook ejecutable** | [`notebooks/EP3_MLY1101_Telco_Churn.ipynb`](notebooks/EP3_MLY1101_Telco_Churn.ipynb) |
-| **Guion de presentación (10 min)** | [`guion_presentacion.md`](guion_presentacion.md) |
+
 
 > [!IMPORTANT]
 > **Resumen ejecutivo:** El modelo final **`Voting (Soft)`** con umbral calibrado en entrenamiento (`0.34`) alcanza un **`ROC-AUC = 0.8468`** y un **`Recall = 0.8021`** sobre el conjunto de prueba, logrando detectar **300 de los 374 clientes que abandonan la compañía (80 de cada 100 casos reales)**. En paralelo, la segmentación no supervisada (`K-Means, k = 3`) identifica un segmento crítico (**45.1%** de la cartera) con contrato mensual y fibra óptica que concentra una tasa de abandono del **44.04%**.
