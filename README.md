@@ -313,7 +313,7 @@ Tanto la importancia por permutación sobre el `Pipeline` completo como los valo
 ## 11. Estructura del Repositorio y Reproducibilidad
 
 ```text
-Telco_Dataset/
+ML-Telco_Customer_Churn/
 ├── data/
 │   └── Telco_Customer_Churn_Dataset.csv      # Dataset original (7,043 x 21)
 ├── notebooks/
