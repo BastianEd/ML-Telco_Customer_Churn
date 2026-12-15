@@ -317,24 +317,24 @@ Telco_Dataset/
 ├── data/
 │   └── Telco_Customer_Churn_Dataset.csv      # Dataset original (7,043 x 21)
 ├── notebooks/
-│   └── EP3_MLY1101_Telco_Churn.ipynb         # Notebook completo y ejecutable (12 secciones)
+│   └── EX_MLY1101_Telco_Churn.ipynb         # Notebook completo y ejecutable (12 secciones)
 ├── models/
 │   ├── final_churn_model.joblib              # Pipeline Voting (Soft) entrenado
 │   └── model_metadata.json                   # Umbral (0.34), semilla y métricas en test
 ├── images/                                   # 16 gráficos generados automáticamente
-├── guion_presentacion.md                     # Diapositivas y guion hablado (~10 min)
+├── requirements.txt                          # Librerías necesarias
 └── README.md                                 # Informe técnico del proyecto
 ```
 
 ### Entorno verificado y ejecución paso a paso
 - **Versiones probadas:** `Python 3.15.2`, `pandas 3.1.1`, `numpy 2.5.4`, `scikit-learn 1.9.1`, `matplotlib 3.11.2`, `seaborn 0.13.2`, `shap 0.54.1`, `joblib 1.6.0`.
 - **Cómo reproducir el notebook completo:**
-  1. Abrir [`notebooks/EP3_MLY1101_Telco_Churn.ipynb`](notebooks/EP3_MLY1101_Telco_Churn.ipynb) en JupyterLab o VS Code.
+  1. Abrir [`notebooks/EX_MLY1101_Telco_Churn.ipynb`](notebooks/EX_MLY1101_Telco_Churn.ipynb) en JupyterLab o VS Code.
   2. Seleccionar **"Restart & Run All"**. El notebook resuelve todas las rutas de manera relativa (`data/`, `images/`, `models/`) y fija `RANDOM_STATE = 42`.
 - **Cómo usar el modelo serializado para inferencia:**
   ```python
   import json, joblib, pandas as pd
-
+WS
   modelo = joblib.load("models/final_churn_model.joblib")
   meta = json.loads(open("models/model_metadata.json", encoding="utf-8").read())
 
