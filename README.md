@@ -334,7 +334,7 @@ Telco_Dataset/
 - **Cómo usar el modelo serializado para inferencia:**
   ```python
   import json, joblib, pandas as pd
-WS
+
   modelo = joblib.load("models/final_churn_model.joblib")
   meta = json.loads(open("models/model_metadata.json", encoding="utf-8").read())
 
